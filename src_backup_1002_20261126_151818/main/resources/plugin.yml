@@ -1,0 +1,16 @@
+name: gMate-Bridge
+version: 1.0.01
+main: live.elitecraft.gmatebridge.GMateBridgePlugin
+api-version: '1.20'
+softdepend: [Vault, PlaceholderAPI]
+author: gamer85
+description: Official gMate server bridge for non-mod Java & Bedrock players. Note - I am not a professional coder, this is a community passion project.
+website: https://elitecraft.live
+commands:
+  gmate:
+    description: Open gMate GUI
+    usage: /gmate [login|register|logout|wc|gc|dm|reload]
+    aliases: [gm]
+permissions:
+  gmate.use: { default: true }
+  gmate.owner: { default: op }

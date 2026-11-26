@@ -1,0 +1,25 @@
+# gMate-Bridge Config (ELITECRAFT)
+# Free: /gmate GUI, Friends, DMs, World Chat, Cosmetics & Emotes
+# Free Partner (apply at https://elitecraft.live): Guilds, [TAG] Prefixes, VC, Telemetry
+
+# Paste your Free Partner API key (ecp_...) or leave "" for Free mode
+partner-api-key: ""
+
+bedrock:
+  # Floodgate prefix for Bedrock players (usually "." or "_")
+  username-prefix: "."
+
+prefixes:
+  # Show Guild [TAG] in tab & chat (Partner only)
+  enabled: true
+  format: "&6[%tag%] &r"
+  refresh-seconds: 30
+
+telemetry:
+  # Sync online players, kills & playtime (Partner only)
+  enabled: true
+  sync-seconds: 60
+
+chat:
+  # Anti-spam cooldown in ms (1000 = 1 second)
+  cooldown-ms: 1000
