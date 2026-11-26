@@ -30,3 +30,11 @@ more setup notes and architecture info are in the **Wiki** tab.
 ## license
 
 released under the MIT License, check [LICENSE](LICENSE) file.
+
+## upcoming features (planned)
+
+things we have planned for upcoming updates:
+- **mini games hub:** built-in 1v1, 2v2, 4v4 and hide and seek modes with squad matchmaking.
+- **partner server hosting:** option to run matches across partner servers cleanly.
+- **world recycling system:** multiverse-style reusable arena worlds + `max-active-matches` config limit so server ram doesnt blow up.
+- **bedrock companion fix:** auto-login on `/gmate link` (no double login needed for bedrock) and real working in-game voice/session controls.
